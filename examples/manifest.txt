@@ -1,0 +1,3 @@
+# Relative paths are resolved from this file.
+../tests/fixtures/healthy_project
+../tests/fixtures/risky_project

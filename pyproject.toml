@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-risk-heatmap"
+version = "0.1.0"
+description = "Scan repositories and generate risk heatmap reports for DevTools and operations quality."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "repo-risk-heatmap maintainers" }
+]
+keywords = ["devtools", "repository", "risk", "ci", "coverage", "operations"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Utilities"
+]
+dependencies = []
+
+[project.scripts]
+repo-risk-heatmap = "repo_risk_heatmap.cli:main"
+
+[tool.setuptools]
+packages = ["repo_risk_heatmap"]
+
+[tool.repo-risk-heatmap]
+note = "Runtime config is JSON; this section is informational for packaging metadata."

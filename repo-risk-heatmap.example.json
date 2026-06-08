@@ -1,0 +1,24 @@
+{
+  "weights": {
+    "coverage": 15,
+    "ci": 15,
+    "recency": 10,
+    "dependencies": 12,
+    "readme": 12,
+    "license": 10,
+    "examples": 8,
+    "hygiene": 18
+  },
+  "ignore": [
+    ".git/**",
+    "__pycache__/**",
+    "node_modules/**",
+    "dist/**",
+    "build/**",
+    "fixtures/tmp/**"
+  ],
+  "stale_days": 180,
+  "quiet_days": 90,
+  "readme_min_chars": 600,
+  "fail_above": 70
+}
